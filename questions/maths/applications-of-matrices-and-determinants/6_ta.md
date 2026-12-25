@@ -7,10 +7,11 @@ answers:
   - "-80"
 ---
 
-**$A=\begin{bmatrix}2&0\1&5\end{bmatrix}$ மற்றும் $B=\begin{bmatrix}1&4\2&0\end{bmatrix}$ எனில், $|\operatorname{adj}(AB)|=$**
+**$A=\begin{bmatrix}2&0\\\\1&5\end{bmatrix}$ மற்றும் $B=\begin{bmatrix}1&4\\\\2&0\end{bmatrix}$ எனில், $|\operatorname{adj}(AB)|=$**
 
-```
-2	imes2 அணிகளுக்கு,
+---
+
+$2\times 2$ அணிகளுக்கு,
 
 $$
 |\operatorname{adj}(AB)|=|AB|=|A||B|.
@@ -27,4 +28,3 @@ $$
 $$
 |\operatorname{adj}(AB)|=10\cdot(-8)=-80.
 $$
-```
