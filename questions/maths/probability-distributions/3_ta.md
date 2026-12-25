@@ -1,0 +1,19 @@
+---
+tags:
+  - public
+  - half-yearly
+  - '2026'
+  - 1-marks
+choices:
+  - '$\frac{3}{4}$'
+  - '$\frac{1}{5}$'
+  - '$\frac{4}{5}$'
+answers:
+  - '$\frac{1}{4}$'
+---
+
+## $P(X = 0) = 1 - P(X = 1)$ மற்றும் $E(X) = 4\operatorname{Var}(X)$ எனில், $P(X = 0)$-ன் மதிப்பு
+
+---
+
+#### $P(X = 0) + P(X = 1) = 1$ என்பதால் $X$ என்பது $p = P(X = 1)$ மற்றும் $q = P(X = 0) = 1 - p$ கொண்ட பெர்னௌலி மாறியாகும். எனவே $E(X) = p$ மற்றும் $\operatorname{Var}(X) = pq$. $E(X) = 4\operatorname{Var}(X)$ என்பதிலிருந்து $p = 4pq \implies q = \frac{1}{4}$ ($p \neq 0$) கிடைக்கும். ஆகவே $P(X = 0) = \frac{1}{4}$.
