@@ -3,6 +3,8 @@ tags:
   - public
   - half-yearly
   - '2026'
+  - '2025'
+  - '2022'
   - 1-marks
 choices:
   - '$(0, 0)$'

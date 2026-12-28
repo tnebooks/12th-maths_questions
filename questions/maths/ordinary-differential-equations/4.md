@@ -3,6 +3,7 @@ tags:
   - public
   - half-yearly
   - '2026'
+  - '2025'
   - 1-marks
 choices:
   - '$y = 3x^2 + 4$'

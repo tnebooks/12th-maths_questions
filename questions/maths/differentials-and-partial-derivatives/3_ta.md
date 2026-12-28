@@ -3,6 +3,7 @@ tags:
   - public
   - half-yearly
   - '2026'
+  - '2025'
   - 1-marks
 choices:
   - '$e^{x^2+y^2}$'
