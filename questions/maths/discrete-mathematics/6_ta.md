@@ -4,6 +4,7 @@ tags:
   - half-yearly
   - '2026'
   - 1-marks
+  - imp
 choices:
   - 'மெய்மை (tautology)'
   - 'முரண்பாடு (contradiction)'

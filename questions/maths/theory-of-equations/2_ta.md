@@ -6,6 +6,7 @@ tags:
   - '2024'
   - '2022'
   - 1-marks
+  - imp
 choices:
   - '$-\frac{p}{r}$'
   - '$\frac{q}{r}$'

@@ -4,6 +4,7 @@ tags:
   - half-yearly
   - '2026'
   - 1-marks
+  - imp
 choices:
   - '$\frac{\pi}{4}$'
   - '$\frac{\pi}{3}$'

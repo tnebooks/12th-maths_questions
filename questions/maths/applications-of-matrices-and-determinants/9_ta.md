@@ -4,6 +4,7 @@ tags:
   - '2024'
   - '2021'
   - 1-marks
+  - imp
 choices:
   - '$\operatorname{adj} A = |A|A^{-1}$'
   - '$\det A^{-1} = (\det A)^{-1}$'

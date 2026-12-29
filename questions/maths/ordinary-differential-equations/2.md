@@ -4,6 +4,7 @@ tags:
   - half-yearly
   - '2026'
   - 1-marks
+  - imp
 choices:
   - '$P = Ce^{-kt}$'
   - '$P = Ckt$'
